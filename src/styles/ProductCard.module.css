@@ -1,0 +1,51 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* IMAGE AREA */
+.imageWrapper {
+  position: relative;
+  background: #f6f6f6;
+  padding: 20px;
+}
+
+.image {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+/* HEART ICON */
+.heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #bbb;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.heart:hover {
+  color: #666;
+}
+
+.active {
+  color: #d32f2f;
+}
+
+/* TEXT */
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.price {
+  font-size: 13px;
+  font-weight: 600;
+}

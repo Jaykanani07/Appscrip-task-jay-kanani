@@ -1,0 +1,32 @@
+.filters {
+  width: 220px;
+  font-size: 13px;
+}
+
+.filters h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.filters button {
+  display: block;
+  background: none;
+  border: none;
+  padding: 8px 0;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.filters button:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .filters {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}

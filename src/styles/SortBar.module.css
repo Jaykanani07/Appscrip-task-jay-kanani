@@ -1,0 +1,49 @@
+.sortWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  font-size: 13px;
+}
+
+.count {
+  color: #555;
+}
+
+.sort {
+  position: relative;
+}
+
+.sortBtn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 12px 0;
+  width: 200px;
+  z-index: 10;
+}
+
+.dropdown p {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.dropdown p:hover {
+  background: #f5f5f5;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .sortWrapper {
+    margin-bottom: 20px;
+  }
+}
